@@ -57,7 +57,7 @@ hr {
     text-align: center;
     width: 100%;
     font-size: 1rem;
-    margin: 1em 0 0 0;
+    margin: 1rem 0 0 0;
     height: fit-content;
 }
 
@@ -116,7 +116,7 @@ fieldset {
     padding: 10px;
     border-radius: 10px;
     background-color: var(--form-clear-color);
-    margin: 1em auto 1em auto;
+    margin: 1rem auto 1rem auto;
 }
 
 input {
@@ -133,7 +133,7 @@ textarea {
     border-radius: 10px;
     margin: 5px;
     width: 50%;
-    height: 5em;
+    height: 5rem;
     overflow: hidden;
     font-size: 100%;
 }
@@ -209,10 +209,11 @@ h3 {
 }
 
 .portfolio_presentation {
-    font-size: 125%;
+    font-size: 1.1rem;
     color: var(--primary-color);
     margin: 1% 5% 1% 5%;
     text-align: left;
+    line-height: 1.75;
 }
 
 .category {
@@ -223,7 +224,7 @@ h3 {
     background-color: var(--primary-color);
     border: solid 2px var(--secondary-color);
     border-radius: 10px;
-    margin: 2em 0 0 0;
+    margin: 2rem 0 0 0;
 }
 
 .flex_container {
@@ -307,7 +308,7 @@ h3 {
     }
 
     .btn {
-        padding: 0.5em;
+        padding: 0.5rem;
         position: absolute;
         transform: translateY(-50%);
         top: 50%;
@@ -439,7 +440,7 @@ h3 {
 }
 
 .uncredited {
-    font-size: 1.25rem;
+    font-size: 1rem;
     text-align: center;
     vertical-align: middle;
     background-color: var(--clear-color);
@@ -491,7 +492,7 @@ h3 {
 
 .icon_small {
     margin: 0;
-    height: 2em;
+    height: 2rem;
     width: auto;
 }
 
@@ -582,7 +583,7 @@ main {
     color: var(--primary-color);
     font-size: clamp(2.2rem, 5vw, 3.5rem);
     line-height: 1.08;
-    letter-spacing: -0.04em;
+    letter-spacing: -0.04rem;
 }
 
 .game_world_image {
@@ -640,13 +641,6 @@ main {
     border-left: 4px solid var(--accent-color);
     border-radius: 0.8rem;
     background: rgba(255, 255, 255, 0.82);
-}
-
-.portfolio_presentation {
-    margin: 1rem 2rem;
-    color: var(--text-color);
-    font-size: 1rem;
-    line-height: 1.75;
 }
 
 .portfolio_item {
